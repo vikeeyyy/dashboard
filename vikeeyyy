@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vignesh M | Operations & Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Vignesh M</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Senior Operations Associate</h1>
+  <p>Vendor Strategy | Cost Optimization | SQL & Snowflake Analytics</p>
+  <a href="#projects" class="btn">View My Work</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Data-driven operations professional with experience in LWO workflow management,
+    vendor negotiations, budget review, and utilization analytics. Focused on building
+    scalable reporting systems and driving measurable cost savings.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>LWO Utilization Dashboard</h3>
+    <p>Built SQL-based agent performance model converting time logs into productivity insights.</p>
+  </div>
+
+  <div class="card">
+    <h3>Vendor Cost Optimization Model</h3>
+    <p>Structured scope review and budget validation framework delivering ₹25,000 average savings per property.</p>
+  </div>
+
+  <div class="card">
+    <h3>Workflow Allocation Automation</h3>
+    <p>Designed assignment tracking logic integrating Zendesk and Google Sheets automation.</p>
+  </div>
+
+</section>
+
+<section id="skills">
+  <h2>Core Skills</h2>
+  <ul class="skills">
+    <li>SQL</li>
+    <li>Snowflake</li>
+    <li>Zendesk</li>
+    <li>Google Sheets Automation</li>
+    <li>Vendor Negotiation</li>
+    <li>Budget Review</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: yourmail@gmail.com</p>
+  <p>LinkedIn: linkedin.com/in/yourprofile</p>
+</section>
+
+<footer>
+  <p>© 2026 Vignesh M | Built with GitHub Pages</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #1e293b;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+header {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  background: #2563eb;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href'))
+      .scrollIntoView({
+        behavior: 'smooth'
+      });
+  });
+});
